@@ -1,5 +1,11 @@
 # Software User Guide
 
+### To start the docker container make-sense use the command:
+```
+docker start -ai make-sense
+```
+Note: The name should container should be `make-sense` by default, you can verify that with the command: `docker ps -a`
+
 ### Importing Images & Exporting Labels:
 1. Click on the button `Get started` on the bottom right corner 
 2. Drop the raw images into the box -> select `Object Detection` 
