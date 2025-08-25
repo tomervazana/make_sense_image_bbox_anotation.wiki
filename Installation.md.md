@@ -18,7 +18,10 @@ chmod +x ./run_make_sense.sh
 ./run_make_sense.sh
 ```
 
-Docker will start make-sense container, navigate to: http://localhost:3000/
+Docker will start make-sense container, it will use port 3000 by default when it is available. 
+Navigate to: `http://localhost:3000/` on your web browser
+
+URL source on docker:
 ![make-sense default url.png](https://github.com/tomervazana/make_sense_image_bbox_anotation/blob/main/img/make-sense%20default%20url.png)
 
 ---
