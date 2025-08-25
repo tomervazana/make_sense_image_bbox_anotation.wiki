@@ -8,7 +8,7 @@ Start with **Installation**, then move to the **Software User Guide**, and use *
 
 ## Quick Navigation
 
-* \[\[Installation]] — Prerequisites, install steps, verification, and first-run checks.
+* [Installation](https://github.com/tomervazana/make_sense_image_bbox_anotation/wiki/Installation.md) — Prerequisites, install steps, verification, and first-run checks.
 * \[\[Export & Import]] — Supported formats, schema notes, examples, and troubleshooting.
 * \[\[Software User Guide]] — Core features, workflows, tips, and best practices.
 
