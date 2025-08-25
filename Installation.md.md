@@ -6,7 +6,7 @@
 - Ubuntu Jammy 22.04 (LTS)
 - [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
   - [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
-- [Docker installation script](https://github.com/tomervazana/make_sense_image_bbox_anotation/blob/main/run_make_sense.sh)
+- [Download the docker installation script](https://github.com/tomervazana/make_sense_image_bbox_anotation/blob/main/run_make_sense.sh)
 
 ```
 # Navigate to the installation script (Supposing its in Downloads folder for this example, change it if you need to)
